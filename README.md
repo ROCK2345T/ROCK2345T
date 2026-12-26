@@ -1,21 +1,37 @@
-### Cheick N'Diaye
+<a href="https://cheickmedia.com"><img src="banniere.jpg" alt="Cheick N'Diaye, développeur web et SaaS à Dakar. Badge de portfolio avec sa photo." width="100%"></a>
 
-Je conçois, je priorise et je livre des **logiciels B2B**, du problème client jusqu'à la production. Dakar · disponible en freelance de janvier à juin 2027.
+# Cheick N'Diaye
 
-**3** produits en ligne · **5** apps en test · **311** commits en 8 semaines · **1 100+** tests automatisés · des agents IA dans ma boucle de delivery, tous les jours.
+Développeur web et SaaS à Dakar. Je pars du problème du client et je vais jusqu'à la production.
 
-| | Produit | Ce qu'il fait | Statut |
-|---|---|---|---|
-| 🟧 | [**Samalid**](https://samalid.com) | Des numéros qui passent et le bon décideur, pour les commerciaux B2B d'Afrique de l'Ouest. Paiement Wave et Orange Money. | En production |
-| ⬛ | [**Kanaga**](https://getkanaga.com) | Repère les arnaques et les usurpations de marque sur TikTok, vidéos en wolof comprises. | En ligne |
-| ⬜ | **Relais** | Prospection B2B par e-mail pilotée par un agent, avec délivrabilité surveillée. | Usage interne |
-| 🟦 | [**Karnet**](https://karnet.cheickstudio.com) | CRM mobile pour les commerçants de Dakar, développé en équipe de trois. | En équipe |
-| 🟨 | 5 apps mobiles | Appels d'offres, sous-titres, recettes, histoires du soir, appareil photo rétro. | En test |
+**[Mon site](https://cheickmedia.com)** · **[Études de cas](https://github.com/ROCK2345T/product-portfolio)** · **[M'écrire](mailto:cheick@cheickstudio.com)** · Disponible en freelance, janvier à juin 2027
 
-**Site :** [cheickmedia.com](https://cheickmedia.com)
+## Produits
 
-**À lire :** [l'étude de cas Samalid](https://github.com/ROCK2345T/product-portfolio) (decision log, architecture et API, data, SEO, delivery avec agents IA).
+| Produit | Ce qu'il fait | Statut |
+|---|---|---|
+| **[Samalid](https://samalid.com)** | Numéros vérifiés et contact du décideur pour les commerciaux d'Afrique de l'Ouest. Paiement Wave et Orange Money. | 🟢 En ligne |
+| **[Kanaga](https://getkanaga.com)** | Repère les arnaques et les usurpations de marque sur TikTok, vidéos en wolof comprises. | 🟢 En ligne |
+| **[Karnet](https://karnet.cheickstudio.com)** | CRM mobile pour les commerçants de Dakar, développé en équipe de trois. | 🔵 En équipe |
+| **[Relais](https://github.com/ROCK2345T/product-portfolio/blob/main/docs/06-relais.md)** | Prospection par e-mail pilotée par un agent IA, avec délivrabilité surveillée. | ⚪ Interne |
+| **Dossier prêt** | Contrôle un dossier d'appel d'offres avant son dépôt. | 🟡 En test |
 
-**Stack :** TypeScript · TanStack Start · React · Convex · Cloudflare Workers · Tailwind · shadcn/ui · Vitest · Playwright · Claude Code
+Du 19 octobre au 26 décembre 2026 : 238 commits et plus de 850 tests automatisés sur ces produits.
 
-📫 cheick@cheickstudio.com
+## Par où commencer
+
+- **Vous recrutez ?** Lisez [les décisions derrière Samalid](https://github.com/ROCK2345T/product-portfolio/blob/main/docs/01-samalid-produit-et-decisions.md), puis [son architecture](https://github.com/ROCK2345T/product-portfolio/blob/main/docs/02-samalid-architecture-et-api.md).
+- **Vous codez ?** Regardez [site-produit](https://github.com/ROCK2345T/site-produit) : un badge suspendu simulé en JavaScript, sans bibliothèque.
+- **Vous utilisez des agents IA ?** Voici [comment je les encadre](https://github.com/ROCK2345T/product-portfolio/blob/main/docs/04-delivery-avec-agents-ia.md), et quand je n'en mets pas.
+
+## Technologies
+
+| | |
+|---|---|
+| **Interface** | TypeScript, React, TanStack Start, Tailwind CSS, shadcn/ui |
+| **Serveur et données** | Convex, Cloudflare Workers, Better Auth |
+| **Paiement** | Wave, Orange Money, carte, webhooks signés |
+| **Qualité** | Vitest, Playwright, GitHub Actions |
+| **IA** | Claude, Gemini, plafonds de dépense et vérification par le code |
+
+<sub>Le code des produits est privé, car il touche à des données de clients et à des paiements. Je peux le montrer en visio.</sub>
