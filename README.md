@@ -1,4 +1,4 @@
-<a href="https://cheickmedia.com"><img src="banniere.jpg" alt="Cheick N'Diaye, développeur web et SaaS à Dakar. Badge de portfolio avec sa photo." width="100%"></a>
+<a href="https://cheickmedia.com"><img src="portfolio.jpg" alt="Cheick N'Diaye, développeur web et SaaS à Dakar. Badge de portfolio avec sa photo." width="100%"></a>
 
 # Cheick N'Diaye
 
